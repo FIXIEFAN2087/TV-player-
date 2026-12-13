@@ -1,0 +1,1465 @@
+#EXTM3U  x-tvg-url="http://nasharu.tv/iptv/epg/epg_ssiptv.xml" url-tvg="http://nasharu.tv/iptv/epg/epg_full.xml.gz" size="medium"  catchup="shift" catchup-days="3"
+#EXTINF:-1 group-title="ИНФО" tvg-id="no_epg" tvg-logo="https://i.oneme.ru/i?r=BUFxtygYfQ8hp8NJRyp5v4T3BETEMryXrGR8SxN1_PhIjoN5Z7OJPNCp2T4FjvoZWV_ZERglfk28EMHJ5iHH4Lkh&fn=w_1440",Ещё больше листов
+https://v.mover.uz/1LGh1Tef_h.mp4
+#EXTINF:-1 group-title="ИНФО" tvg-id="no_epg" tvg-logo="https://i.oneme.ru/i?r=BUFxtygYfQ8hp8NJRyp5v4T3BETEMryXrGR8SxN1_PhIjoN5Z7OJPNCp2T4FjvoZWV_ZERglfk28EMHJ5iHH4Lkh&fn=w_1440",t.me/community_content
+http://v.mover.uz/1LGh1Tef_h.mp4
+
+#EXTINF:0 group-title="Русские"  tvg-id="pervy" tvg-logo="http://cdn.server-iptv.live/logo/tv/perviy_1_kanal.png",Первый канал HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/101/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="pervy" tvg-logo="http://cdn.server-iptv.live/logo/tv/pervy-sd.png",Первый канал
+#EXTGRP:Русские
+http://ott.server-iptv.live/0101/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="pervy-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/pervy-pl2.png",Первый канал (+2)
+#EXTGRP:Русские
+http://ott.server-iptv.live/180/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="pervy-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/pervy-pl4.png",Первый канал (+4)
+#EXTGRP:Русские
+http://ott.server-iptv.live/181/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="pervy-pl6" tvg-logo="http://cdn.server-iptv.live/logo/tv/pervy-pl6.png",Первый канал (+6)
+#EXTGRP:Русские
+http://ott.server-iptv.live/192/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="pervy-pl9" tvg-logo="http://cdn.server-iptv.live/logo/tv/pervy-pl9.png",Первый канал (+9)
+#EXTGRP:Русские
+http://ott.server-iptv.live/159/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="pervy-mn1" tvg-logo="http://cdn.server-iptv.live/logo/tv/pervy-mn1.png",Первый канал (-1)
+#EXTGRP:Русские
+http://ott.server-iptv.live/137/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rossia1" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossiya-1-ru.png",Россия 1 HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/102/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rossia1" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossia1-sd.png",Россия 1
+#EXTGRP:Русские
+http://ott.server-iptv.live/0102/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rossia1-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossia1-pl2.png",Россия 1 (+2)
+#EXTGRP:Русские
+http://ott.server-iptv.live/182/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rossia1-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossia1-pl4.png",Россия 1 (+4)
+#EXTGRP:Русские
+http://ott.server-iptv.live/183/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rossia1-pl6" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossia1-pl6.png",Россия 1 (+6)
+#EXTGRP:Русские
+http://ott.server-iptv.live/194/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rossia1-pl9" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossia1-pl9.png",Россия 1 (+9)
+#EXTGRP:Русские
+http://ott.server-iptv.live/160/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rossia1-m1" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossia1-m1.png",Россия 1 (-1)
+#EXTGRP:Русские
+http://ott.server-iptv.live/138/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rtr-planeta-eu" tvg-logo="http://cdn.server-iptv.live/logo/tv/rtr_planeta_ru.png",РТР
+#EXTGRP:Русские
+http://ott.server-iptv.live/131/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv_ru.png",НТВ HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/103/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-sd.png",НТВ
+#EXTGRP:Русские
+http://ott.server-iptv.live/0103/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-pl2.png",НТВ (+2)
+#EXTGRP:Русские
+http://ott.server-iptv.live/184/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-pl4.png",НТВ (+4)
+#EXTGRP:Русские
+http://ott.server-iptv.live/185/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-pl7.png",НТВ (+7)
+#EXTGRP:Русские
+http://ott.server-iptv.live/161/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-mn1" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-mn1.png",НТВ (-1)
+#EXTGRP:Русские
+http://ott.server-iptv.live/139/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-mir" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv_world_ru.png",НТВ Мир
+#EXTGRP:Русские
+http://ott.server-iptv.live/2106/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-xit" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv-hit-ru.png",НТВ Хит
+#EXTGRP:Русские
+http://ott.server-iptv.live/1670/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-serial" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv_ru_serial.png",НТВ Сериал
+#EXTGRP:Русские
+http://ott.server-iptv.live/661/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-pravo" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv_ru_pravo.png",НТВ Право
+#EXTGRP:Русские
+http://ott.server-iptv.live/662/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="ntv-style" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntv_ru_styl.png",НТВ Стиль
+#EXTGRP:Русские
+http://ott.server-iptv.live/663/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-ru.png",ТНТ HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/104/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-sd.png",ТНТ
+#EXTGRP:Русские
+http://ott.server-iptv.live/0104/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl2.png",ТНТ +2
+#EXTGRP:Русские
+http://ott.server-iptv.live/186/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl4.png",ТНТ +4
+#EXTGRP:Русские
+http://ott.server-iptv.live/174/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt-pl7.png",ТНТ +7
+#EXTGRP:Русские
+http://ott.server-iptv.live/197/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-ru.png",ТНТ4 HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/0121/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-ru.png",ТНТ4
+#EXTGRP:Русские
+http://ott.server-iptv.live/121/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt4-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl2.png",ТНТ4 (+2)
+#EXTGRP:Русские
+http://ott.server-iptv.live/158/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt4-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl4.png",ТНТ4 (+4)
+#EXTGRP:Русские
+http://ott.server-iptv.live/157/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tnt4-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/tnt4-pl7.png",ТНТ4 (+7)
+#EXTGRP:Русские
+http://ott.server-iptv.live/154/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rentv" tvg-logo="http://cdn.server-iptv.live/logo/tv/ren-tv-ru.png",РЕН ТВ HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/106/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rentv" tvg-logo="http://cdn.server-iptv.live/logo/tv/rentv-sd.png",РЕН ТВ
+#EXTGRP:Русские
+http://ott.server-iptv.live/0106/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rentv-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/rentv-pl2.png",РЕН ТВ +2
+#EXTGRP:Русские
+http://ott.server-iptv.live/188/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rentv-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/rentv-pl4.png",Рен ТВ +4
+#EXTGRP:Русские
+http://ott.server-iptv.live/193/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rentv-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/rentv-pl7.png",Рен ТВ +7
+#EXTGRP:Русские
+http://ott.server-iptv.live/166/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="sts" tvg-logo="http://cdn.server-iptv.live/logo/tv/sts-ru.png",СТС HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/107/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="sts" tvg-logo="http://cdn.server-iptv.live/logo/tv/sts-ru.png",СТС
+#EXTGRP:Русские
+http://ott.server-iptv.live/0107/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="sts-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/sts-pl2.png",СТС (+2)
+#EXTGRP:Русские
+http://ott.server-iptv.live/189/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="sts-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/sts-pl4.png",СТС (+4)
+#EXTGRP:Русские
+http://ott.server-iptv.live/164/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="sts-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/sts-pl7.png",СТС (+7)
+#EXTGRP:Русские
+http://ott.server-iptv.live/190/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="sts-love" tvg-logo="http://cdn.server-iptv.live/logo/tv/sts-love-ru.png",СТС Love
+#EXTGRP:Русские
+http://ott.server-iptv.live/125/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="super" tvg-logo="http://cdn.server-iptv.live/logo/tv/subbota-ru.png",Суббота HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/0126/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="super" tvg-logo="http://cdn.server-iptv.live/logo/tv/subbota-ru.png",Суббота
+#EXTGRP:Русские
+http://ott.server-iptv.live/126/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="yu" tvg-logo="http://cdn.server-iptv.live/logo/tv/u_tv_ru.png",Ю ТВ
+#EXTGRP:Русские
+http://ott.server-iptv.live/124/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="domashny" tvg-logo="http://cdn.server-iptv.live/logo/tv/domashniy-ru.png",Домашний HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/0110/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="domashny" tvg-logo="http://cdn.server-iptv.live/logo/tv/domashniy-ru.png",Домашний
+#EXTGRP:Русские
+http://ott.server-iptv.live/110/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="domashny-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/domashny-pl2.png",Домашний +2
+#EXTGRP:Русские
+http://ott.server-iptv.live/179/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="domashny-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/domashny-pl4.png",Домашний +4
+#EXTGRP:Русские
+http://ott.server-iptv.live/168/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="domashny-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/domashny-pl7.png",Домашний +7
+#EXTGRP:Русские
+http://ott.server-iptv.live/173/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tvcentr" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv_centr_ru.png",ТВЦ
+#EXTGRP:Русские
+http://ott.server-iptv.live/109/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tvcentr-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/tvcentr-pl2.png",ТВЦ +2
+#EXTGRP:Русские
+http://ott.server-iptv.live/176/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tvcentr-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tvcentr-pl4.png",ТВЦ +4
+#EXTGRP:Русские
+http://ott.server-iptv.live/199/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tvcentr-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/tvcentr-pl7.png",ТВЦ +7
+#EXTGRP:Русские
+http://ott.server-iptv.live/155/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="5kanal-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/5_kanal_ru.png",Пятый Канал HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/0105/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="5kanal-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/5_kanal_ru.png",Пятый Канал
+#EXTGRP:Русские
+http://ott.server-iptv.live/105/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="5kanal-ru-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/5kanal-ru-pl2.png",Пятый Канал (+2)
+#EXTGRP:Русские
+http://ott.server-iptv.live/187/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="5kanal-ru-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/5kanal-ru-pl4.png",Пятый Канал (+4)
+#EXTGRP:Русские
+http://ott.server-iptv.live/171/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="5kanal-ru-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/5kanal-ru-pl7.png",Пятый Канал (+7)
+#EXTGRP:Русские
+http://ott.server-iptv.live/177/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="zvezda" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekanal_zvezda_ru.png",Звезда HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/0108/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="zvezda" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekanal_zvezda_ru.png",Звезда
+#EXTGRP:Русские
+http://ott.server-iptv.live/108/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="zvezda-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/zvezda-pl2.png",Звезда (+2)
+#EXTGRP:Русские
+http://ott.server-iptv.live/191/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="zvezda-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/zvezda-pl4.png",Звезда (+4)
+#EXTGRP:Русские
+http://ott.server-iptv.live/167/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="zvezda-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/zvezda-pl7.png",Звезда (+7)
+#EXTGRP:Русские
+http://ott.server-iptv.live/198/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tv3-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv_3_ru.png",ТВ3
+#EXTGRP:Русские
+http://ott.server-iptv.live/119/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tv3-ru-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv3-ru-pl2.png",ТВ3 +2
+#EXTGRP:Русские
+http://ott.server-iptv.live/178/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tv3-ru-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv3-ru-pl4.png",ТВ3 +4
+#EXTGRP:Русские
+http://ott.server-iptv.live/175/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="tv3-ru-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv3-ru-pl7.png",ТВ3 +7
+#EXTGRP:Русские
+http://ott.server-iptv.live/156/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="che" tvg-logo="http://cdn.server-iptv.live/logo/tv/che-ru.png",Че
+#EXTGRP:Русские
+http://ott.server-iptv.live/111/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="che-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/che-pl2.png",Че +2
+#EXTGRP:Русские
+http://ott.server-iptv.live/172/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="che-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/che-pl4.png",Че +4
+#EXTGRP:Русские
+http://ott.server-iptv.live/195/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="che-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/che-pl7.png",Че +7
+#EXTGRP:Русские
+http://ott.server-iptv.live/162/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="mir" tvg-logo="http://cdn.server-iptv.live/logo/tv/mir_ru.png",Мир
+#EXTGRP:Русские
+http://ott.server-iptv.live/122/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="kvn-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/kvn_ru.png",КВН ТВ
+#EXTGRP:Русские
+http://ott.server-iptv.live/120/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="anekdottv" tvg-logo="http://cdn.server-iptv.live/logo/tv/anekdot_tv_ru.png",Анекдот ТВ
+#EXTGRP:Русские
+http://ott.server-iptv.live/127/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="piatnica" tvg-logo="http://cdn.server-iptv.live/logo/tv/pyat_nitsa_ru.png",Пятница HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/112/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="piatnica" tvg-logo="http://cdn.server-iptv.live/logo/tv/piatnica-sd.png",Пятница
+#EXTGRP:Русские
+http://ott.server-iptv.live/0112/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="piatnica-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/piatnica-pl2.png",Пятница (+2)
+#EXTGRP:Русские
+http://ott.server-iptv.live/196/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="piatnica-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/piatnica-pl4.png",Пятница (+4)
+#EXTGRP:Русские
+http://ott.server-iptv.live/169/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="piatnica-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/piatnica-pl7.png",Пятница (+7)
+#EXTGRP:Русские
+http://ott.server-iptv.live/163/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="centralnoye-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/centralnoe-tv-ru.png",Центральное телевидение
+#EXTGRP:Русские
+http://ott.server-iptv.live/1400/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="smotrim-100-prazdnik" tvg-logo="http://cdn.server-iptv.live/logo/tv/smotrim-100-prazdnik.png",Смотрим 100% Праздник
+#EXTGRP:Русские
+http://ott.server-iptv.live/6003/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="smotrim-100-lubov" tvg-logo="http://cdn.server-iptv.live/logo/tv/smotrim-100-lubov.png",Смотрим 100% Любовь
+#EXTGRP:Русские
+http://ott.server-iptv.live/6006/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="smotrim-100-muzhskoe" tvg-logo="http://cdn.server-iptv.live/logo/tv/smotrim-100-muzhskoe.png",Смотрим 100% Мужское
+#EXTGRP:Русские
+http://ott.server-iptv.live/6005/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="smotrim-100-detskoe" tvg-logo="http://cdn.server-iptv.live/logo/tv/smotrim-100-detskoe.png",Смотрим 100% Детское
+#EXTGRP:Русские
+http://ott.server-iptv.live/6002/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="smotrim-100-klassika" tvg-logo="http://cdn.server-iptv.live/logo/tv/smotrim-100-klassika.png",Смотрим 100% Классика
+#EXTGRP:Русские
+http://ott.server-iptv.live/6004/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="smotrim-100-fakty" tvg-logo="http://cdn.server-iptv.live/logo/tv/smotrim-100-fakty.png",Смотрим 100% Факты
+#EXTGRP:Русские
+http://ott.server-iptv.live/6001/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="sarafan" tvg-logo="http://cdn.server-iptv.live/logo/tv/sarafan_ru.png",Сарафан
+#EXTGRP:Русские
+http://ott.server-iptv.live/133/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="gags-network" tvg-logo="http://cdn.server-iptv.live/logo/tv/gags-network.png",Gags Network
+#EXTGRP:Русские
+http://ott.server-iptv.live/141/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="2na2" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekanal_2x2_ru.png",2x2
+#EXTGRP:Русские
+http://ott.server-iptv.live/115/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rbk" tvg-logo="http://cdn.server-iptv.live/logo/tv/rbk_tv_ru.png",РБК-ТВ
+#EXTGRP:Русские
+http://ott.server-iptv.live/118/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="euronews" tvg-logo="http://cdn.server-iptv.live/logo/tv/euronews_fr.png",Euronews Россия
+#EXTGRP:Русские
+http://ott.server-iptv.live/140/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="rossia-24" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossiya_24.png",Россия-24
+#EXTGRP:Русские
+http://ott.server-iptv.live/113/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="360-news" tvg-logo="http://cdn.server-iptv.live/logo/tv/360-degree-novosti-ru.png",360° Новости HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/136/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="izvestia" tvg-logo="http://cdn.server-iptv.live/logo/tv/izvestiatv-ru.png",Известия
+#EXTGRP:Русские
+http://ott.server-iptv.live/134/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="mir-24" tvg-logo="http://cdn.server-iptv.live/logo/tv/mir_24_ru.png",Мир 24
+#EXTGRP:Русские
+http://ott.server-iptv.live/132/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="moskva-24" tvg-logo="http://cdn.server-iptv.live/logo/tv/moskva_24_ru.png",Москва 24
+#EXTGRP:Русские
+http://ott.server-iptv.live/114/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="dozhd" tvg-logo="http://cdn.server-iptv.live/logo/tv/dozhd_ru.png",Дождь
+#EXTGRP:Русские
+http://ott.server-iptv.live/130/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="nastoyaschee-vremia" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastoiaschee-vremia.png",Настоящее время HD
+#EXTGRP:Русские
+http://ott.server-iptv.live/143/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="deutsche-welle-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/deutsche_welle_tv_de.png",Deutsche Welle
+#EXTGRP:Русские
+http://ott.server-iptv.live/142/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="kultura" tvg-logo="http://cdn.server-iptv.live/logo/tv/rossiya_kultura.png",Россия К +0
+#EXTGRP:Русские
+http://ott.server-iptv.live/117/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="kultura-pl2" tvg-logo="http://cdn.server-iptv.live/logo/tv/kultura-pl2.png",Россия К +2
+#EXTGRP:Русские
+http://ott.server-iptv.live/170/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="kultura-pl4" tvg-logo="http://cdn.server-iptv.live/logo/tv/kultura-pl4.png",Россия К +4
+#EXTGRP:Русские
+http://ott.server-iptv.live/165/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="kultura-pl7" tvg-logo="http://cdn.server-iptv.live/logo/tv/kultura-pl7.png",Россия К +7
+#EXTGRP:Русские
+http://ott.server-iptv.live/153/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="sankt-peterburg" tvg-logo="http://cdn.server-iptv.live/logo/tv/sankt_peterburg_ru.png",Санкт-Петербург
+#EXTGRP:Русские
+http://ott.server-iptv.live/135/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="otr" tvg-logo="http://cdn.server-iptv.live/logo/tv/otr_ru.png",ОТР
+#EXTGRP:Русские
+http://ott.server-iptv.live/123/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="spas" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekanal-spas-ru.png",Спас
+#EXTGRP:Русские
+http://ott.server-iptv.live/128/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="soyuz" tvg-logo="http://cdn.server-iptv.live/logo/tv/soyuz_ru.png",Союз
+#EXTGRP:Русские
+http://ott.server-iptv.live/129/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Русские"  tvg-id="grozny" tvg-logo="http://cdn.server-iptv.live/logo/tv/gtrk_groznyj_ru.png",Грозный
+#EXTGRP:Русские
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8
+#EXTINF:0 group-title="Русские"  tvg-id="rgvk-dagestan" tvg-logo="http://cdn.server-iptv.live/logo/tv/rgvk_dagestan_ru.png",РГВК Дагестан
+#EXTGRP:Русские
+https://dagestan.mediacdn.ru/cdn/dagestan/playlist_hdhigh.m3u8
+#EXTINF:0 group-title="Украинские"  tvg-id="kvartal-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/kvartal_tv_ua.png",Квартал ТВ
+#EXTGRP:Украинские
+http://ott.server-iptv.live/313/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="novy-kanal-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/novy-kanal-ua.png",Новий канал
+#EXTGRP:Украинские
+http://ott.server-iptv.live/303/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="stb-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekanal_stb_ua.png",СТБ
+#EXTGRP:Украинские
+http://ott.server-iptv.live/304/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="inter-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/inter_ua.png",Интер
+#EXTGRP:Украинские
+http://ott.server-iptv.live/305/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="ictv-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/ictv_ua.png",ICTV
+#EXTGRP:Украинские
+http://ott.server-iptv.live/302/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="ictv-ukraine" tvg-logo="http://cdn.server-iptv.live/logo/tv/ictv_ua.png",ICTV 2 HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/339/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="1plus1" tvg-logo="http://cdn.server-iptv.live/logo/tv/1_plus_1_ua.png",1+1 Марафон UA
+#EXTGRP:Украинские
+http://ott.server-iptv.live/306/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="1plus1-ukraina" tvg-logo="http://cdn.server-iptv.live/logo/tv/1plus1-ukraina.png",1+1 Україна UA
+#EXTGRP:Украинские
+http://ott.server-iptv.live/340/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="ua-pershy" tvg-logo="http://cdn.server-iptv.live/logo/tv/ua-pershy.png",UA:Перший HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/312/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="espreso-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/espreso-tv-ua.png",Еспресо TV
+#EXTGRP:Украинские
+http://ott.server-iptv.live/317/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="unian-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/unian.png",Уніaн HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/307/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="ntn-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntn_ua.png",НТН HD UA
+#EXTGRP:Украинские
+http://ott.server-iptv.live/318/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="2plus2" tvg-logo="http://cdn.server-iptv.live/logo/tv/2-plus-2-ua.png",2+2
+#EXTGRP:Украинские
+http://ott.server-iptv.live/308/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="k1-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/k1_ua.png",К1
+#EXTGRP:Украинские
+http://ott.server-iptv.live/310/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="k2-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/k2-ua.png",К2
+#EXTGRP:Украинские
+http://ott.server-iptv.live/311/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="filmua-drama" tvg-logo="http://cdn.server-iptv.live/logo/tv/film_ua_drama.png",Film.Ua Drama
+#EXTGRP:Украинские
+http://ott.server-iptv.live/322/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="enter-film" tvg-logo="http://cdn.server-iptv.live/logo/tv/enter_film_ua.png",Enter-фільм
+#EXTGRP:Украинские
+http://ott.server-iptv.live/315/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="rybalka" tvg-logo="http://cdn.server-iptv.live/logo/tv/rybalka-telekanal-ua.png",Рибалка HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/316/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="tet-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/tet.png",ТЕТ
+#EXTGRP:Украинские
+http://ott.server-iptv.live/342/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="tvoje-kino-action" tvg-logo="http://cdn.server-iptv.live/logo/tv/tvoje-kino-action.png",Твоє кіно. Action
+#EXTGRP:Украинские
+http://ott.server-iptv.live/328/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="tvoje-kino-xit" tvg-logo="http://cdn.server-iptv.live/logo/tv/tvoje-kino-xit.png",Твоє кіно. Хіт
+#EXTGRP:Украинские
+http://ott.server-iptv.live/326/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="tvoje-kino-relax" tvg-logo="http://cdn.server-iptv.live/logo/tv/tvoje-kino-relax.png",Твоє кіно. Relax
+#EXTGRP:Украинские
+http://ott.server-iptv.live/329/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="cine-plus" tvg-logo="http://cdn.server-iptv.live/logo/tv/cine-plus.png",Cine+ HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/330/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="nashe-lubimoe-kino-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/nashe-lubimoe-kino-ua.png",Наше Любимое Кино HD UA
+#EXTGRP:Украинские
+http://ott.server-iptv.live/324/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="amc" tvg-logo="http://cdn.server-iptv.live/logo/tv/amc-us.png",AMC
+#EXTGRP:Украинские
+http://ott.server-iptv.live/325/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="bigudi" tvg-logo="http://cdn.server-iptv.live/logo/tv/bigudi.png",Бiгудi
+#EXTGRP:Украинские
+http://ott.server-iptv.live/343/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="kus-kus" tvg-logo="http://cdn.server-iptv.live/logo/tv/kus-kus.png",Кус Кус HD UA
+#EXTGRP:Украинские
+http://ott.server-iptv.live/323/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="priamyj" tvg-logo="http://cdn.server-iptv.live/logo/tv/priamyj.png",Прямий HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/344/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="24news-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/24news-ua.png",24 канал
+#EXTGRP:Украинские
+http://ott.server-iptv.live/338/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="ua-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/ua-tv.png",FREEДОМ UATV
+#EXTGRP:Украинские
+http://ott.server-iptv.live/301/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="sonce-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/sonce_telekanal_ua.png",Сонце
+#EXTGRP:Украинские
+http://ott.server-iptv.live/320/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="mega-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/mega-ua.png",Мега
+#EXTGRP:Украинские
+http://ott.server-iptv.live/314/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="otse" tvg-logo="http://cdn.server-iptv.live/logo/tv/oce-ua.png",ОЦЕ HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/321/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="rada-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/rada_ua.png",Рада HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/334/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="pixel" tvg-logo="http://cdn.server-iptv.live/logo/tv/piksel_tv.png",Піксель
+#EXTGRP:Украинские
+http://ott.server-iptv.live/509/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="ua-kyiv" tvg-logo="http://cdn.server-iptv.live/logo/tv/ua-kyiv.png",Суспільне Київ HD
+#EXTGRP:Украинские
+http://ott.server-iptv.live/335/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="ua-odesa" tvg-logo="http://cdn.server-iptv.live/logo/tv/ua-odesa.png",Суспільне Одеса
+#EXTGRP:Украинские
+http://ott.server-iptv.live/309/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Украинские"  tvg-id="reportior" tvg-logo="http://cdn.server-iptv.live/logo/tv/reportior.png",Репортер (Одесса)
+#EXTGRP:Украинские
+http://ott.server-iptv.live/337/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineMan.png",CineMan
+#EXTGRP:Кино
+http://ott.server-iptv.live/682/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-premium" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman_premium.png",CineMan Premium
+#EXTGRP:Кино
+http://ott.server-iptv.live/1664/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-top" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManTOP.png",CineMan Top
+#EXTGRP:Кино
+http://ott.server-iptv.live/683/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-action" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManAction.png",CineMan Action
+#EXTGRP:Кино
+http://ott.server-iptv.live/689/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-marvel" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManMARVEL.png",CineMan Marvel
+#EXTGRP:Кино
+http://ott.server-iptv.live/688/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-melodrama" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManMelodrama.png",CineMan Melodrama
+#EXTGRP:Кино
+http://ott.server-iptv.live/690/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-comedy" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManComedy.png",CineMan Комедия
+#EXTGRP:Кино
+http://ott.server-iptv.live/691/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-thriller" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManThiller.png",CineMan Thriller
+#EXTGRP:Кино
+http://ott.server-iptv.live/686/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-katastrofy" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-katastrofy.png",CineMan Катастрофы
+#EXTGRP:Кино
+http://ott.server-iptv.live/693/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-uzhasy" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManUzhasy.png",CineMan Ужасы
+#EXTGRP:Кино
+http://ott.server-iptv.live/692/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-old4k" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-old4k.png",CineMan OLD 4K
+#EXTGRP:Кино
+http://ott.server-iptv.live/1603/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-vhs" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManVHS.png",CineMan VHS
+#EXTGRP:Кино
+http://ott.server-iptv.live/685/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-skorpom" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-skorpom.png",CineMan Скорая помощь
+#EXTGRP:Кино
+http://ott.server-iptv.live/694/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-miniseries" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManMiniSeries.png",CineMan MiniSeries
+#EXTGRP:Кино
+http://ott.server-iptv.live/1662/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-komseri" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-komseri.png",CineMan Комедийные сериалы
+#EXTGRP:Кино
+http://ott.server-iptv.live/1604/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-musw" tvg-logo="http://cdn.server-iptv.live/logo/tv/Cineman-MW.png",CineMan Ментовские Войны
+#EXTGRP:Кино
+http://ott.server-iptv.live/1657/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-gluhar" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-gluhar.png",CineMan Глухарь + Карпов
+#EXTGRP:Кино
+http://ott.server-iptv.live/1672/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-pes" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineMan-Pes.png",CineMan ПёС
+#EXTGRP:Кино
+http://ott.server-iptv.live/1658/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-lesnik" tvg-logo="http://cdn.server-iptv.live/logo/tv/Cineman-Forester.png",CineMan Лесник
+#EXTGRP:Кино
+http://ott.server-iptv.live/1659/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-aircrash" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-aircrash.png",CineMan Air Crash
+#EXTGRP:Кино
+http://ott.server-iptv.live/419/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-sssr4k" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-sssr4k.png",CineMan CCCP 4K
+#EXTGRP:Кино
+http://ott.server-iptv.live/1602/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-sssr-fhd" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-sssr-fhd.png",CineMan CCCP FHD
+#EXTGRP:Кино
+http://ott.server-iptv.live/655/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-dub-ssr" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-dub-ssr.png",CineMan Дубляж СССР
+#EXTGRP:Кино
+http://ott.server-iptv.live/645/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-vovserials" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-vovserials.png",CineMan Военные Сериалы
+#EXTGRP:Кино
+http://ott.server-iptv.live/1609/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="amedia-premium" tvg-logo="http://cdn.server-iptv.live/logo/tv/amedia-premium-ru.png",Amedia Premium
+#EXTGRP:Кино
+http://ott.server-iptv.live/624/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="amedia-hit" tvg-logo="http://cdn.server-iptv.live/logo/tv/amedia-hit-ru.png",Amedia Hit
+#EXTGRP:Кино
+http://ott.server-iptv.live/625/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="amedia1" tvg-logo="http://cdn.server-iptv.live/logo/tv/a_media_ru_1.png",А1 HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/640/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="amedia2" tvg-logo="http://cdn.server-iptv.live/logo/tv/a_media_ru_2.png",A2 HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/641/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinopremiera-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_kino_premyera.png",КИНОПРЕМЬЕРА HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/613/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinoxit" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_kino_hit.png",КИНОХИТ
+#EXTGRP:Кино
+http://ott.server-iptv.live/608/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinomiks" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_kino_miks.png",КИНОМИКС
+#EXTGRP:Кино
+http://ott.server-iptv.live/609/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinosemiya" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_kino_semja.png",КИНОСЕМЬЯ
+#EXTGRP:Кино
+http://ott.server-iptv.live/610/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinosvidanie" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_kino_svidanie.png",КИНОСВИДАНИЕ
+#EXTGRP:Кино
+http://ott.server-iptv.live/614/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="muzhskoe-kino" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_muzhskoe_kino.png",МУЖСКОЕ КИНО
+#EXTGRP:Кино
+http://ott.server-iptv.live/633/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinokomedia" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_kino_medija.png",Кинокомедия
+#EXTGRP:Кино
+http://ott.server-iptv.live/654/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinouzhas" tvg-logo="http://cdn.server-iptv.live/logo/tv/kinouzhas-ru.png",Киноужас HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/642/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="vip-premiere" tvg-logo="http://cdn.server-iptv.live/logo/tv/vip-premiere-se.png",Viju+ Premiere HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/605/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="tv1000-action" tvg-logo="http://cdn.server-iptv.live/logo/tv/viasat_tv1000_action.png",Viju TV1000 Action
+#EXTGRP:Кино
+http://ott.server-iptv.live/623/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="tv1000-action-cee" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv1000-action-cee.png",Viasat Kino Action HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1601/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="vip-megahit" tvg-logo="http://cdn.server-iptv.live/logo/tv/vip-megahit-se.png",Viju+ Megahit HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/606/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="vip-comedy" tvg-logo="http://cdn.server-iptv.live/logo/tv/vip-comedy-se.png",Viju+ Comedy HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/607/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="vip-comedy-cee" tvg-logo="http://cdn.server-iptv.live/logo/tv/vip-comedy-cee.png",Viasat Kino Comedy HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1605/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="tv1000-worldkino" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv-1000-world-kino-ru.png",Viasat World Kino
+#EXTGRP:Кино
+http://ott.server-iptv.live/1608/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="tv1000-cee" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv1000-cee.png",Viasat Kino HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/618/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="tv1000" tvg-logo="http://cdn.server-iptv.live/logo/tv/viasat_tv1000_east.png",Viju TV1000
+#EXTGRP:Кино
+http://ott.server-iptv.live/622/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="vip-serial" tvg-logo="http://cdn.server-iptv.live/logo/tv/vip-serial.png",Viju+ Serial HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/636/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinopokaz" tvg-logo="http://cdn.server-iptv.live/logo/tv/kinopokaz.png",Кинопоказ HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/611/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="premialnoe-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/premialnoe-ru.png",Премиальное HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/612/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="khit" tvg-logo="http://cdn.server-iptv.live/logo/tv/hit-ru.png",Хит HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/665/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kino-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/kino_tv_ru.png",КИНО ТВ
+#EXTGRP:Кино
+http://ott.server-iptv.live/600/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="ostrosiuzhetnoe-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/ostrosyuzhetnoye-ru.png",Остросюжетное HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/604/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinowood" tvg-logo="http://cdn.server-iptv.live/logo/tv/kinowood.png",Kinowood HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1610/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="blokbaster" tvg-logo="http://cdn.server-iptv.live/logo/tv/blokbaster-ru.png",Блокбастер HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/668/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kino-24" tvg-logo="http://cdn.server-iptv.live/logo/tv/kino-24.png",Kino 24
+#EXTGRP:Кино
+http://ott.server-iptv.live/1671/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinoliving" tvg-logo="http://cdn.server-iptv.live/logo/tv/kinoliving.png",KinoLiving
+#EXTGRP:Кино
+http://ott.server-iptv.live/1663/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="plan-b" tvg-logo="http://cdn.server-iptv.live/logo/tv/plan-b.png",Plan B
+#EXTGRP:Кино
+http://ott.server-iptv.live/1607/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kamedi" tvg-logo="http://cdn.server-iptv.live/logo/tv/kamedi.png",Камеди HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/676/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="komedijnoe-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/komediynoe-ru.png",Комедийное HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/617/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="russkaya-komedia" tvg-logo="http://cdn.server-iptv.live/logo/tv/russkaya_komediya_ru.png",Комедия
+#EXTGRP:Кино
+http://ott.server-iptv.live/671/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="shokiruyushchee-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/shokiruyushchee-hd.png",Шокирующее HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1661/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="trashtv" tvg-logo="http://cdn.server-iptv.live/logo/tv/trashtv.png",Trash HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/674/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="nst" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastoyashee_strashnoe_tv_ru.png",НСТ
+#EXTGRP:Кино
+http://ott.server-iptv.live/660/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="hollywood-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/hollywood-hd-us-ru.png",Hollywood HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/669/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="hollywood" tvg-logo="http://cdn.server-iptv.live/logo/tv/hollywood-ru.png",Hollywood
+#EXTGRP:Кино
+http://ott.server-iptv.live/634/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="okko-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/okko-tv.png",Okko TV
+#EXTGRP:Кино
+http://ott.server-iptv.live/656/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="mir-seriala" tvg-logo="http://cdn.server-iptv.live/logo/tv/mir_seriala_ru.png",Мир Сериала
+#EXTGRP:Кино
+http://ott.server-iptv.live/627/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinoseria" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_kino_seriya.png",Киносерия
+#EXTGRP:Кино
+http://ott.server-iptv.live/650/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="domkino-premium" tvg-logo="http://cdn.server-iptv.live/logo/tv/dom_kino_ru_premium.png",Дом Кино Премиум HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/603/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="domkino" tvg-logo="http://cdn.server-iptv.live/logo/tv/dom_kino_ru.png",Дом Кино
+#EXTGRP:Кино
+http://ott.server-iptv.live/635/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="nashe-novoe-kino" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_nashe_novoe_kino.png",Наше новое кино
+#EXTGRP:Кино
+http://ott.server-iptv.live/620/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="nashehd" tvg-logo="http://cdn.server-iptv.live/logo/tv/nashe-ru.png",Наше HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/616/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="nash-kinopokaz" tvg-logo="http://cdn.server-iptv.live/logo/tv/nash-kinopokaz.png",Наш Кинопоказ HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/666/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="tv1000-russkoe-kino" tvg-logo="http://cdn.server-iptv.live/logo/tv/viasat_tv1000_russkoe_kino.png",Viju TV1000 Русское
+#EXTGRP:Кино
+http://ott.server-iptv.live/621/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-rukino" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManRuKino.png",CineMan РуКино
+#EXTGRP:Кино
+http://ott.server-iptv.live/687/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="rodnoe-kino" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_rodnoe_kino.png",Родное кино
+#EXTGRP:Кино
+http://ott.server-iptv.live/678/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="pobeda" tvg-logo="http://cdn.server-iptv.live/logo/tv/pobeda-ru.png",Победа
+#EXTGRP:Кино
+http://ott.server-iptv.live/632/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="arsenaltv" tvg-logo="http://cdn.server-iptv.live/logo/tv/arsenal-ru.png",Арсенал HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/664/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="patriot" tvg-logo="http://cdn.server-iptv.live/logo/tv/patriot.png",Патриот
+#EXTGRP:Кино
+http://ott.server-iptv.live/652/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="russky-roman" tvg-logo="http://cdn.server-iptv.live/logo/tv/russkiy_roman_ru.png",Русский роман
+#EXTGRP:Кино
+http://ott.server-iptv.live/629/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="pro-lyubov" tvg-logo="http://cdn.server-iptv.live/logo/tv/pro-lyubov.png",Про Любовь HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/667/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="romantichnoe-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/romantichnoe-ru.png",Романтичное HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1660/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="dushevnoe-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/dushevnoe-hd.png",Душевное кино HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/697/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="russky-bestseller" tvg-logo="http://cdn.server-iptv.live/logo/tv/russkiy_bestseller_ru.png",Русский бестселлер
+#EXTGRP:Кино
+http://ott.server-iptv.live/630/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="russky-detektiv" tvg-logo="http://cdn.server-iptv.live/logo/tv/russkiy_detektiv_ru.png",Русский детектив
+#EXTGRP:Кино
+http://ott.server-iptv.live/679/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="russky-illuzion" tvg-logo="http://cdn.server-iptv.live/logo/tv/russkiy_illusion_ru.png",Русский Иллюзион
+#EXTGRP:Кино
+http://ott.server-iptv.live/631/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="illuzion-plus" tvg-logo="http://cdn.server-iptv.live/logo/tv/illusion_plus.png",Иллюзион+
+#EXTGRP:Кино
+http://ott.server-iptv.live/638/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="feniks-plus-kino" tvg-logo="http://cdn.server-iptv.live/logo/tv/fenix_plus_kino.png",Феникс+ Кино
+#EXTGRP:Кино
+http://ott.server-iptv.live/680/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="veles-sssr" tvg-logo="http://cdn.server-iptv.live/logo/tv/veles-sssr.png",VeleS СССР
+#EXTGRP:Кино
+http://ott.server-iptv.live/1600/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="mosfilm" tvg-logo="http://cdn.server-iptv.live/logo/tv/mosfilm.png",Мосфильм. Золотая коллекция
+#EXTGRP:Кино
+http://ott.server-iptv.live/659/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="lubimoe-kino" tvg-logo="http://cdn.server-iptv.live/logo/tv/lubimoe_kino.png",Любимое кино
+#EXTGRP:Кино
+http://ott.server-iptv.live/619/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="retro-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/retro_tv_ru.png",Ретро
+#EXTGRP:Кино
+http://ott.server-iptv.live/658/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="vhs-ka" tvg-logo="http://cdn.server-iptv.live/logo/tv/vhs-ka.png",VHS-ка HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/615/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="sony-scifi" tvg-logo="http://cdn.server-iptv.live/logo/tv/sony_scifi_ru.png",Sony Sci-Fi
+#EXTGRP:Кино
+http://ott.server-iptv.live/648/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="dorama" tvg-logo="http://cdn.server-iptv.live/logo/tv/dorama-uk.png",Дорама
+#EXTGRP:Кино
+http://ott.server-iptv.live/675/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="fox" tvg-logo="http://cdn.server-iptv.live/logo/tv/fox_global.png",FX HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/626/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="foxlife" tvg-logo="http://cdn.server-iptv.live/logo/tv/fox-life-us.png",FX Life
+#EXTGRP:Кино
+http://ott.server-iptv.live/646/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="shot-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/shot-tv-ru.png",Shot TV
+#EXTGRP:Кино
+http://ott.server-iptv.live/657/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bolt-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/bolt.png",Bolt
+#EXTGRP:Кино
+http://ott.server-iptv.live/637/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kinoman" tvg-logo="http://cdn.server-iptv.live/logo/tv/kinoman.png",Киноман
+#EXTGRP:Кино
+http://ott.server-iptv.live/653/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cinema-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekarta_ru_cinema.png",Cinema
+#EXTGRP:Кино
+http://ott.server-iptv.live/628/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="tvxxi" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv21_lv.png",TV XXI
+#EXTGRP:Кино
+http://ott.server-iptv.live/601/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="evrokino" tvg-logo="http://cdn.server-iptv.live/logo/tv/eurokino.png",Еврокино
+#EXTGRP:Кино
+http://ott.server-iptv.live/602/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="cineman-svaty" tvg-logo="http://cdn.server-iptv.live/logo/tv/CineManSvaty.png",CineMan Сваты
+#EXTGRP:Кино
+http://ott.server-iptv.live/684/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="star-cinema" tvg-logo="http://cdn.server-iptv.live/logo/tv/star-cinema-ru.png",Star Cinema Россия HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/643/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="star-family" tvg-logo="http://cdn.server-iptv.live/logo/tv/star-family-ua.png",Star Family Россия HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/673/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="kineko" tvg-logo="http://cdn.server-iptv.live/logo/tv/kineko.png",Кинеко
+#EXTGRP:Кино
+http://ott.server-iptv.live/639/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="sapfir" tvg-logo="http://cdn.server-iptv.live/logo/tv/sapfir.png",Сапфир
+#EXTGRP:Кино
+http://ott.server-iptv.live/647/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="sony-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/sony.png",.red
+#EXTGRP:Кино
+http://ott.server-iptv.live/695/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="sony-turbo" tvg-logo="http://cdn.server-iptv.live/logo/tv/sony-turbo.png",.black
+#EXTGRP:Кино
+http://ott.server-iptv.live/649/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bollywood-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/bollywood_ru_hd.png",Bollywood HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/644/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="indiyskoe-kino" tvg-logo="http://cdn.server-iptv.live/logo/tv/nastroy_kino_ru_indisjkoe_kino.png",Индийское кино
+#EXTGRP:Кино
+http://ott.server-iptv.live/651/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-premiere" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_premiere.png",BCU Premiere HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1614/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-kinozal-prem-1" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_premiere_1.png",BCU Кинозал Premiere 1 HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1619/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-kinozal-prem-2" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_premiere_2.png",BCU Кинозал Premiere 2 HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1622/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-kinozal-prem-3" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_premiere_3.png",BCU Кинозал Premiere 3 HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1623/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-kinorating" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_kinorating.png",BCU Kinorating HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1613/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-marvel" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_marvel.png",BCU Marvel HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1612/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-fantastic" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_fantastic.png",BCU Fantastic HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1606/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-romantic" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_romantic.png",BCU Romantic HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1616/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-stars" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_stars.png",BCU Stars HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1618/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-vhs" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_vhs.png",BCU VHS HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1620/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-russian" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_russian.png",BCU Russian HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1617/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кино"  tvg-id="bcu-svaty" tvg-logo="http://cdn.server-iptv.live/logo/tv/bcu_svati.png",BCU Сваты HD
+#EXTGRP:Кино
+http://ott.server-iptv.live/1624/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="cineman-fitnes" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-fitnes.png",CineMan Фитнес
+#EXTGRP:Спорт
+http://ott.server-iptv.live/1404/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-premier" tvg-logo="http://cdn.server-iptv.live/logo/tv/match-premier-ru.png",МАТЧ ПРЕМЬЕР
+#EXTGRP:Спорт
+http://ott.server-iptv.live/208/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-premier" tvg-logo="http://cdn.server-iptv.live/logo/tv/match-premier-ru.png",МАТЧ ПРЕМЬЕР SD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/0208/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_tv.png",Матч ТВ
+#EXTGRP:Спорт
+http://ott.server-iptv.live/207/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_tv.png",Матч ТВ
+#EXTGRP:Спорт
+http://ott.server-iptv.live/0207/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-football1" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_futbol_1.png",Матч! Футбол 1
+#EXTGRP:Спорт
+http://ott.server-iptv.live/202/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-football1" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_futbol_1.png",Матч! Футбол 1
+#EXTGRP:Спорт
+http://ott.server-iptv.live/0202/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-football2" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_futbol_2.png",Матч! Футбол 2
+#EXTGRP:Спорт
+http://ott.server-iptv.live/203/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-football2" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_futbol_2.png",Матч! Футбол 2
+#EXTGRP:Спорт
+http://ott.server-iptv.live/0203/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-football3" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_futbol_3.png",Матч! Футбол 3
+#EXTGRP:Спорт
+http://ott.server-iptv.live/204/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-football3" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_futbol_3.png",Матч! Футбол 3
+#EXTGRP:Спорт
+http://ott.server-iptv.live/0204/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="okko-football" tvg-logo="http://cdn.server-iptv.live/logo/tv/okko-football.png",Окко Футбол HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/232/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="okko-chemp" tvg-logo="http://cdn.server-iptv.live/logo/tv/okko-chemp.png",Окко Чемпионат
+#EXTGRP:Спорт
+http://ott.server-iptv.live/233/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="football-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekanal_futbol_ru.png",Футбол
+#EXTGRP:Спорт
+http://ott.server-iptv.live/230/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="upltv" tvg-logo="http://cdn.server-iptv.live/logo/tv/upltv.png",UPL.TV
+#EXTGRP:Спорт
+http://ott.server-iptv.live/212/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="okko-sport-2" tvg-logo="http://cdn.server-iptv.live/logo/tv/okko-sport-2.png",Окко.Прайм Спорт
+#EXTGRP:Спорт
+http://ott.server-iptv.live/236/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="okko-sport" tvg-logo="http://cdn.server-iptv.live/logo/tv/okko-sport.png",Окко Спорт HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/238/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="megogo-sport" tvg-logo="http://cdn.server-iptv.live/logo/tv/megogo-sport.png",Megogo Спорт HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/237/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-igra" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_igra.png",Матч! Игра
+#EXTGRP:Спорт
+http://ott.server-iptv.live/205/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-arena" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_arena.png",Матч! Арена HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/206/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-arena" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_arena.png",Матч! Арена
+#EXTGRP:Спорт
+http://ott.server-iptv.live/0206/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-nash-sport" tvg-logo="http://cdn.server-iptv.live/logo/tv/match-strana-ru.png",МАТЧ! СТРАНА
+#EXTGRP:Спорт
+http://ott.server-iptv.live/209/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="match-boets" tvg-logo="http://cdn.server-iptv.live/logo/tv/match_ru_boets.png",МАТЧ! Боец
+#EXTGRP:Спорт
+http://ott.server-iptv.live/210/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="setanta-kz" tvg-logo="http://cdn.server-iptv.live/logo/tv/setanta-kz.png",Setanta Qazaqstan HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/228/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="setanta-sports" tvg-logo="http://cdn.server-iptv.live/logo/tv/setanta_sports_1.jpg",Setanta Eurasia HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/220/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="setanta-sports-plus" tvg-logo="http://cdn.server-iptv.live/logo/tv/setanta_sports_2.jpg",Setanta Eurasia Plus
+#EXTGRP:Спорт
+http://ott.server-iptv.live/221/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="setanta-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/setanta-ua.png",Setanta Ukraine HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/222/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="setanta-plus-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/setanta-plus-ua.png",Setanta Ukraine Plus HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/214/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="setanta-prem-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/setanta-prem-ua.png",Setanta Premium [UA]
+#EXTGRP:Спорт
+http://ott.server-iptv.live/217/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.png",Спорт онлайн
+#EXTGRP:Спорт
+http://ott.server-iptv.live/211/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="eurosport1" tvg-logo="http://cdn.server-iptv.live/logo/tv/eurosport_fr_1.png",Eurosport 1 HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/200/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="eurosport2" tvg-logo="http://cdn.server-iptv.live/logo/tv/eurosport_fr_2.png",Eurosport 2 HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/201/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="eurosport1" tvg-logo="http://cdn.server-iptv.live/logo/tv/eurosport_fr_1.png",Eurosport 1 HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/0200/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="eurosport2" tvg-logo="http://cdn.server-iptv.live/logo/tv/eurosport_fr_2.png",Eurosport 2 HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/0201/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="tvp-sport" tvg-logo="http://cdn.server-iptv.live/logo/tv/tvp-sport.png",TVP Sport HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/241/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="viasat-sport" tvg-logo="http://cdn.server-iptv.live/logo/tv/viasat-sport-east-se.png",Viju+ Sport
+#EXTGRP:Спорт
+http://ott.server-iptv.live/215/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="m1global" tvg-logo="http://cdn.server-iptv.live/logo/tv/m-1-global-tv-ru.png",MMA-TV.com
+#EXTGRP:Спорт
+http://ott.server-iptv.live/223/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="fightbox-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/fight_box_hd.png",FightBox
+#EXTGRP:Спорт
+http://ott.server-iptv.live/224/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="ufc" tvg-logo="http://cdn.server-iptv.live/logo/tv/ufc-tv-rossiya-us-ru.png",Удар HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/227/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="box-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/boks_tv_ru.png",Бокс ТВ
+#EXTGRP:Спорт
+http://ott.server-iptv.live/216/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="kxl-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/khl_ru_hd.png",КХЛ HD
+#EXTGRP:Спорт
+http://ott.server-iptv.live/218/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="kxl" tvg-logo="http://cdn.server-iptv.live/logo/tv/khl_ru.png",КХЛ ТВ
+#EXTGRP:Спорт
+http://ott.server-iptv.live/225/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="start" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv_start.png",Старт
+#EXTGRP:Спорт
+http://ott.server-iptv.live/226/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="suspilne-sport-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/suspilne-sport-ua.png",Суспільне Спорт
+#EXTGRP:Спорт
+http://ott.server-iptv.live/240/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="belarus5" tvg-logo="http://cdn.server-iptv.live/logo/tv/belorys5.jpg",Беларусь 5 BY
+#EXTGRP:Спорт
+http://ott.server-iptv.live/219/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Спорт"  tvg-id="nba-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/nba-tv.png",NBA TV
+#EXTGRP:Спорт
+http://ott.server-iptv.live/229/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="national-geographic" tvg-logo="http://cdn.server-iptv.live/logo/tv/nat_geo_us.png",National Geographic HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/402/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="discovery-channel" tvg-logo="http://cdn.server-iptv.live/logo/tv/discovery-channel-east-us.png",Discovery Channel HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/401/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="hd-life" tvg-logo="http://cdn.server-iptv.live/logo/tv/hdl-ru.png",HDL HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/412/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="viasat-nature-history-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/viasat-nature-history-hd.png",Viju+ Planet HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/420/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="nauka-20" tvg-logo="http://cdn.server-iptv.live/logo/tv/nauka_ru.png",Наука HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/406/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="curiosity-stream" tvg-logo="http://cdn.server-iptv.live/logo/tv/curiosity-stream.png",Curiosity Stream HD orig
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/1409/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="galaxy-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/galaxy_tv_ru.png",Galaxy
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/447/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="tlc" tvg-logo="http://cdn.server-iptv.live/logo/tv/tlc_uk.png",TLC
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/413/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="id-xtra-eu" tvg-logo="http://cdn.server-iptv.live/logo/tv/investigation_discovery_us.png",Investigation Discovery
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/443/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="animal-planet-eu" tvg-logo="http://cdn.server-iptv.live/logo/tv/animal-planet-us.png",Animal Planet
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/400/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="nat-geo-wild" tvg-logo="http://cdn.server-iptv.live/logo/tv/nat_geo_wild_us.png",Nat Geo Wild
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/403/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="love-nature-4k" tvg-logo="http://cdn.server-iptv.live/logo/tv/love_nature_ca.png",Love Nature 4K
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/446/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="viasat-nature" tvg-logo="http://cdn.server-iptv.live/logo/tv/viasat_nature_hd.png",Viju Nature
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/449/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="rtg-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/rtg_russian_travel_guide.png",RTG TV
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/411/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="travel-channel" tvg-logo="http://cdn.server-iptv.live/logo/tv/travel_channel_us.png",Travel Channel
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/409/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="travel-adventure" tvg-logo="http://cdn.server-iptv.live/logo/tv/travel_adventure_channel_ru.png",Travel+Adventure
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/416/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="moya-planeta" tvg-logo="http://cdn.server-iptv.live/logo/tv/moya-planeta-ru.png",Моя Планета
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/404/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="bolshaya-azia" tvg-logo="http://cdn.server-iptv.live/logo/tv/bolshaya-aziya.png",Большая Азия HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/1402/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="viasat-explore" tvg-logo="http://cdn.server-iptv.live/logo/tv/viasat_explore_ru.png",Viju Explore
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/417/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="the-explorers" tvg-logo="http://cdn.server-iptv.live/logo/tv/the-explorers.png",The Explorers
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/1406/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="history" tvg-logo="http://cdn.server-iptv.live/logo/tv/history.png",History HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/414/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="h2" tvg-logo="http://cdn.server-iptv.live/logo/tv/h2-latinoamerica-us.png",History2
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/415/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="terra-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/terra-ru.png",Terra
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/0402/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="viasat-history" tvg-logo="http://cdn.server-iptv.live/logo/tv/viasat_history.png",Viju History
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/410/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="365-dnej" tvg-logo="http://cdn.server-iptv.live/logo/tv/365_dnei_tv_ru.png",365 дней ТВ
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/432/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="istoria" tvg-logo="http://cdn.server-iptv.live/logo/tv/istoriya_telekanal_ru.png",История
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/1403/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="rtd-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/rt_doc_ru.png",RT Documentary HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/1407/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="da-vinci" tvg-logo="http://cdn.server-iptv.live/logo/tv/da-vinci-de.png",Da Vinci
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/1401/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="dikaya-rybalka-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/dikaya-rybalka-hd-ru.png",Дикая рыбалка HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/405/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="dikaya-oxota-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/dikaya-okhota-hd-ru.png",Дикая охота HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/407/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="dialogi-o-rybalke" tvg-logo="http://cdn.server-iptv.live/logo/tv/dialogi_o_rybalke_ru.png",Диалоги о рыбалке HD
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/418/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="dikiy" tvg-logo="http://cdn.server-iptv.live/logo/tv/dikiy.png",Дикий
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/439/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="oxota-i-rybalka" tvg-logo="http://cdn.server-iptv.live/logo/tv/okhota-i-rybalka-ru.png",Охота и Рыбалка
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/438/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="avto24" tvg-logo="http://cdn.server-iptv.live/logo/tv/avto24_ru.png",Авто24
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/408/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="sovsek" tvg-logo="http://cdn.server-iptv.live/logo/tv/soversheno_sekretno_ru.png",Совершенно секретно
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/430/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="vremia" tvg-logo="http://cdn.server-iptv.live/logo/tv/vremya_ru.png",Время
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/431/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="nostalgia" tvg-logo="http://cdn.server-iptv.live/logo/tv/nostalgia_ru.png",Ностальгия
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/433/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="kto-est-kto" tvg-logo="http://cdn.server-iptv.live/logo/tv/kto_est_kto_ru.png",Кто есть кто
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/434/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="bobior" tvg-logo="http://cdn.server-iptv.live/logo/tv/bober_tv_ru.png",Бобёр
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/436/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="kuxnia-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/kuhnya_tv.png",Кухня ТВ
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/435/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="telekafe" tvg-logo="http://cdn.server-iptv.live/logo/tv/telecafe_ru.png",Телекафе
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/437/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="vkus" tvg-logo="http://cdn.server-iptv.live/logo/tv/vkus.png",Вкус
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/1408/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="doktor" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekanal_doktor_ru.png",Доктор
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/448/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Познавательные"  tvg-id="cineman-relax" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-relax.png",CineMan Relax 4K
+#EXTGRP:Познавательные
+http://ott.server-iptv.live/1405/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="zhara" tvg-logo="http://cdn.server-iptv.live/logo/tv/zhara-tv-ru.png",Жара HD
+#EXTGRP:Музыка
+http://ott.server-iptv.live/459/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="muztv" tvg-logo="http://cdn.server-iptv.live/logo/tv/muz-tv-ru.png",МУЗ-ТВ
+#EXTGRP:Музыка
+http://ott.server-iptv.live/456/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="europa-plus-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/europa_plus_tv.png",Europa Plus TV
+#EXTGRP:Музыка
+http://ott.server-iptv.live/453/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge_tv_ru.png",Bridge TV
+#EXTGRP:Музыка
+http://ott.server-iptv.live/452/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge-tv-deluxe-ru.png",Bridge Deluxe HD
+#EXTGRP:Музыка
+http://ott.server-iptv.live/466/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-tv-dance" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge-tv-hits-ru.png",Bridge Hits HD
+#EXTGRP:Музыка
+http://ott.server-iptv.live/461/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-tv-classic" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge_tv_ru_classic.png",Bridge Classic orig
+#EXTGRP:Музыка
+http://ott.server-iptv.live/462/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-tv-fresh" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge-tv-fresh.png",Bridge tv Фрэш
+#EXTGRP:Музыка
+http://ott.server-iptv.live/464/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-tv-shlager" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge-tv-shlyager-ru.png",Bridge Шлягер
+#EXTGRP:Музыка
+http://ott.server-iptv.live/467/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-tv-ruxit" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge-tv-russkiy-hit-ru.png",Bridge Русский Хит
+#EXTGRP:Музыка
+http://ott.server-iptv.live/468/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-tv-rock" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge-tv-rock.png",Bridge Rock
+#EXTGRP:Музыка
+http://ott.server-iptv.live/457/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="bridge-tv-etno" tvg-logo="http://cdn.server-iptv.live/logo/tv/bridge-tv-etno.png",Bridge TV Этно
+#EXTGRP:Музыка
+http://ott.server-iptv.live/473/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="mtv-live-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/mtv_live_hd_us.png",MTV Live HD
+#EXTGRP:Музыка
+http://ott.server-iptv.live/458/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="mcm-top" tvg-logo="http://cdn.server-iptv.live/logo/tv/mcm-top-fr.png",MCM Top Russia
+#EXTGRP:Музыка
+http://ott.server-iptv.live/460/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="shanson-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/shanson_tv_ru.png",Шансон ТВ
+#EXTGRP:Музыка
+http://ott.server-iptv.live/451/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="la-minor" tvg-logo="http://cdn.server-iptv.live/logo/tv/la-minor-ru.png",Ля-минор ТВ
+#EXTGRP:Музыка
+http://ott.server-iptv.live/469/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="classic-music" tvg-logo="http://cdn.server-iptv.live/logo/tv/classic-music.png",Classic Music
+#EXTGRP:Музыка
+http://ott.server-iptv.live/471/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="ru-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/ru_tv_ru.png",RU.TV
+#EXTGRP:Музыка
+http://ott.server-iptv.live/463/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="onemuz" tvg-logo="http://cdn.server-iptv.live/logo/tv/perviy_muzikalnii_ru.png",Первый Музыкальный
+#EXTGRP:Музыка
+http://rtmp.one.by:2300
+#EXTINF:0 group-title="Музыка"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/perviy_muzikalnii_en.png",Первый музыкальный BY
+#EXTGRP:Музыка
+http://rtmp.one.by:1300/
+#EXTINF:0 group-title="Музыка"  tvg-id="m1-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/m1_ua.png",M1 HD
+#EXTGRP:Музыка
+http://ott.server-iptv.live/455/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Музыка"  tvg-id="m2-ua" tvg-logo="http://cdn.server-iptv.live/logo/tv/m2-ua.png",M2 HD
+#EXTGRP:Музыка
+http://ott.server-iptv.live/332/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="cineman-kids4k" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-kids4k.png",CineMan Kids 4K
+#EXTGRP:Детские
+http://ott.server-iptv.live/527/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="cartoons-big" tvg-logo="http://cdn.server-iptv.live/logo/tv/CartoonsBIG.png",Cartoons Big
+#EXTGRP:Детские
+http://ott.server-iptv.live/520/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="cartoons-short" tvg-logo="http://cdn.server-iptv.live/logo/tv/CartoonsSHORT.png",Cartoons Short
+#EXTGRP:Детские
+http://ott.server-iptv.live/521/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="cartoons-90" tvg-logo="http://cdn.server-iptv.live/logo/tv/Cartoons90.png",Cartoons 90
+#EXTGRP:Детские
+http://ott.server-iptv.live/519/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="cineman-simps" tvg-logo="http://cdn.server-iptv.live/logo/tv/cineman-simps.png",CineMan Симпсоны
+#EXTGRP:Детские
+http://ott.server-iptv.live/522/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="mult" tvg-logo="http://cdn.server-iptv.live/logo/tv/mult_ru.png",Мульт
+#EXTGRP:Детские
+http://ott.server-iptv.live/501/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="liova" tvg-logo="http://cdn.server-iptv.live/logo/tv/liova.png",Лёва HD
+#EXTGRP:Детские
+http://ott.server-iptv.live/526/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="karusel" tvg-logo="http://cdn.server-iptv.live/logo/tv/karusel_tv.png",Карусель
+#EXTGRP:Детские
+http://ott.server-iptv.live/116/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="detsky" tvg-logo="http://cdn.server-iptv.live/logo/tv/unicum.png",Уникум
+#EXTGRP:Детские
+http://ott.server-iptv.live/503/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="v-gostiax-u-skazki" tvg-logo="http://cdn.server-iptv.live/logo/tv/v_gostyakh_u_skazki_ru.png",В гостях у сказки
+#EXTGRP:Детские
+http://ott.server-iptv.live/505/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="detsky-mir" tvg-logo="http://cdn.server-iptv.live/logo/tv/detski_mir_ru.png",Детский мир
+#EXTGRP:Детские
+http://ott.server-iptv.live/510/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="baby-time" tvg-logo="http://cdn.server-iptv.live/logo/tv/baby-time.png",Baby Time
+#EXTGRP:Детские
+http://ott.server-iptv.live/508/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="o_" tvg-logo="http://cdn.server-iptv.live/logo/tv/telekanal_o_ru.png",О!
+#EXTGRP:Детские
+http://ott.server-iptv.live/515/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="sts-kids-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/sts-kids-ru.png",СТС Kids HD
+#EXTGRP:Детские
+http://ott.server-iptv.live/517/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="malysh" tvg-logo="http://cdn.server-iptv.live/logo/tv/supergeroi.png",Супергерои
+#EXTGRP:Детские
+http://ott.server-iptv.live/525/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="multimania" tvg-logo="http://cdn.server-iptv.live/logo/tv/multilandia-ru.png",Мультиландия
+#EXTGRP:Детские
+http://ott.server-iptv.live/516/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="kinomult" tvg-logo="http://cdn.server-iptv.live/logo/tv/kinomult.png",Киномульт
+#EXTGRP:Детские
+http://ott.server-iptv.live/513/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="tiji" tvg-logo="http://cdn.server-iptv.live/logo/tv/tiji_fr_russia.png",Tiji
+#EXTGRP:Детские
+http://ott.server-iptv.live/502/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="gulli-girl" tvg-logo="http://cdn.server-iptv.live/logo/tv/gulli-girl-fr-ru.png",Gulli
+#EXTGRP:Детские
+http://ott.server-iptv.live/511/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="solnce" tvg-logo="http://cdn.server-iptv.live/logo/tv/solnce.png",Солнце
+#EXTGRP:Детские
+http://ott.server-iptv.live/500/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="kidstv" tvg-logo="http://cdn.server-iptv.live/logo/tv/kidstv.png",Kids TV HD
+#EXTGRP:Детские
+http://ott.server-iptv.live/524/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="nickelodeon-ru" tvg-logo="http://cdn.server-iptv.live/logo/tv/nickelodeon_us.png",Nickelodeon
+#EXTGRP:Детские
+http://ott.server-iptv.live/504/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="nick-jr" tvg-logo="http://cdn.server-iptv.live/logo/tv/nick_jr_us.png",Nick Jr
+#EXTGRP:Детские
+http://ott.server-iptv.live/512/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="cartoon-network" tvg-logo="http://cdn.server-iptv.live/logo/tv/cartoon_network_global.png",Cartoon Network
+#EXTGRP:Детские
+http://ott.server-iptv.live/506/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="cartoon-classics" tvg-logo="http://cdn.server-iptv.live/logo/tv/cartoon-classics.png",Cartoon Classics
+#EXTGRP:Детские
+http://ott.server-iptv.live/518/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="boomerang" tvg-logo="http://cdn.server-iptv.live/logo/tv/boomerang_global.png",Cartoonito
+#EXTGRP:Детские
+http://ott.server-iptv.live/514/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="jimjam" tvg-logo="http://cdn.server-iptv.live/logo/tv/jimjam-uk.png",JimJam
+#EXTGRP:Детские
+http://ott.server-iptv.live/507/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Детские"  tvg-id="multimuzyka" tvg-logo="http://cdn.server-iptv.live/logo/tv/multimuzyka.png",МультиМузыка
+#EXTGRP:Детские
+http://ott.server-iptv.live/523/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Беларусь"  tvg-id="belarus1" tvg-logo="http://cdn.server-iptv.live/logo/tv/belarus_by_1.png",Беларусь 1
+#EXTGRP:Беларусь
+http://ott.server-iptv.live/381/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Беларусь"  tvg-id="belarus2" tvg-logo="http://cdn.server-iptv.live/logo/tv/belarus2.png",Беларусь 2
+#EXTGRP:Беларусь
+http://ott.server-iptv.live/382/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Беларусь"  tvg-id="belarus3" tvg-logo="http://cdn.server-iptv.live/logo/tv/belarus3.png",Беларусь 3
+#EXTGRP:Беларусь
+http://ott.server-iptv.live/383/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Беларусь"  tvg-id="belarus24" tvg-logo="http://cdn.server-iptv.live/logo/tv/belarus24.png",Беларусь 24 HD
+#EXTGRP:Беларусь
+http://ott.server-iptv.live/385/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Беларусь"  tvg-id="ont-by" tvg-logo="http://cdn.server-iptv.live/logo/tv/ont-by.png",ОНТ BY
+#EXTGRP:Беларусь
+http://ott.server-iptv.live/386/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Беларусь"  tvg-id="tro" tvg-logo="http://cdn.server-iptv.live/logo/tv/belros-ru.png",Союзный
+#EXTGRP:Беларусь
+http://ott.server-iptv.live/380/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Беларусь"  tvg-id="stv-by" tvg-logo="http://cdn.server-iptv.live/logo/tv/stv-by.png",СТВ HD BY
+#EXTGRP:Беларусь
+http://ott.server-iptv.live/384/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Qazaqstan"  tvg-id="pervy-kanal-eurasia-kz" tvg-logo="http://cdn.server-iptv.live/logo/tv/pervy-kanal-eurasia-kz.png",Первый канал Евразия
+#EXTGRP:Qazaqstan
+http://ott.server-iptv.live/2110/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Qazaqstan"  tvg-id="kazakhstan" tvg-logo="http://cdn.server-iptv.live/logo/tv/kazakhstan.png",Qazaqstan
+#EXTGRP:Qazaqstan
+http://ott.server-iptv.live/2103/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Qazaqstan"  tvg-id="astana" tvg-logo="http://cdn.server-iptv.live/logo/tv/astana-tv-kz.png",Astana
+#EXTGRP:Qazaqstan
+http://ott.server-iptv.live/2107/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Qazaqstan"  tvg-id="ktk-kz" tvg-logo="http://cdn.server-iptv.live/logo/tv/ktk-kz.png",КТК
+#EXTGRP:Qazaqstan
+http://ott.server-iptv.live/2109/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Qazaqstan"  tvg-id="xabar24" tvg-logo="http://cdn.server-iptv.live/logo/tv/khabar-24-kz.png",Хабар 24
+#EXTGRP:Qazaqstan
+http://ott.server-iptv.live/2101/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Qazaqstan"  tvg-id="31-kanal-kz" tvg-logo="http://cdn.server-iptv.live/logo/tv/31-kanal-kz.png",31 канал KZ
+#EXTGRP:Qazaqstan
+http://ott.server-iptv.live/2104/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Qazaqstan"  tvg-id="ntk-kz" tvg-logo="http://cdn.server-iptv.live/logo/tv/ntk-kz.png",НТК
+#EXTGRP:Qazaqstan
+http://ott.server-iptv.live/2105/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Qazaqstan"  tvg-id="mtrk-kz" tvg-logo="http://cdn.server-iptv.live/logo/tv/mtrk-kz.png",МТРК
+#EXTGRP:Qazaqstan
+http://ott.server-iptv.live/2102/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="aztv" tvg-logo="http://cdn.server-iptv.live/logo/tv/aztv.png",AzTV
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5001/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="medeniyyet" tvg-logo="http://cdn.server-iptv.live/logo/tv/medeniyyet.png",Medeniyyet TV
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5012/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="ictimai-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/ictimai-tv.png",Ictimai
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5013/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="azad-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/azad-tv.png",Azad Azərbaycan (ATV)
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5002/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="xezer" tvg-logo="http://cdn.server-iptv.live/logo/tv/xezer.png",Xezer
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5005/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="cbc-az" tvg-logo="http://cdn.server-iptv.live/logo/tv/cbc-az.png",CBC AZ
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5004/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="space-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/space-tv.png",Space TV
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5009/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="arb-az" tvg-logo="http://cdn.server-iptv.live/logo/tv/arb-az.png",ARB
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5003/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="arb-24" tvg-logo="http://cdn.server-iptv.live/logo/tv/arb-24.png",ARB24
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5006/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="arb-gunes" tvg-logo="http://cdn.server-iptv.live/logo/tv/arb-gunes.png",ARB Gunes
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5007/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="kanal-s" tvg-logo="http://cdn.server-iptv.live/logo/tv/kanal-s.png",Kanal S
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5008/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="dunya-az" tvg-logo="http://cdn.server-iptv.live/logo/tv/dunya-az.png",Dunya TV
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5010/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="cbc-sport" tvg-logo="http://cdn.server-iptv.live/logo/tv/cbc-sport.png",CBC Sport
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5011/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="idman" tvg-logo="http://cdn.server-iptv.live/logo/tv/idman.png",Idman TV
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5014/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="mtv-az" tvg-logo="http://cdn.server-iptv.live/logo/tv/mtv-az.png",MTV Azerbaycan
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5015/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="realtv-az" tvg-logo="http://cdn.server-iptv.live/logo/tv/realtv-az.png",RealTV HD
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5016/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="baku-az" tvg-logo="http://cdn.server-iptv.live/logo/tv/baku-az.png",Baku TV
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5017/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Azerbaijan"  tvg-id="gunaz-tv" tvg-logo="http://cdn.server-iptv.live/logo/tv/gunaz-tv.png",GUNAZ TV
+#EXTGRP:Azerbaijan
+http://ott.server-iptv.live/5020/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",1 TV Georgia
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5401/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",2 TV
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5402/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Imedi
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5403/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Ajara TV
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5405/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",GDS TV
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5406/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Qartuli TV
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5410/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Comedy Arkhi
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5411/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Pos TV
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5412/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Palitra News
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5413/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Georgia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Marao
+#EXTGRP:Georgia
+http://ott.server-iptv.live/5415/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кыргызстан"  tvg-id="balastan" tvg-logo="http://cdn.server-iptv.live/logo/tv/balastan.png",Баластан
+#EXTGRP:Кыргызстан
+http://ott.server-iptv.live/5702/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кыргызстан"  tvg-id="madanyat" tvg-logo="http://cdn.server-iptv.live/logo/tv/madanyat.png",КТРК Маданият KG
+#EXTGRP:Кыргызстан
+http://ott.server-iptv.live/5705/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кыргызстан"  tvg-id="ktrk-muzyka" tvg-logo="http://cdn.server-iptv.live/logo/tv/ktrk-muzyka.png",КТРК Музыка
+#EXTGRP:Кыргызстан
+http://ott.server-iptv.live/5706/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кыргызстан"  tvg-id="utrk" tvg-logo="http://cdn.server-iptv.live/logo/tv/utrk.png",УТРК
+#EXTGRP:Кыргызстан
+http://ott.server-iptv.live/5708/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Кыргызстан"  tvg-id="ala-too-24" tvg-logo="http://cdn.server-iptv.live/logo/tv/ala-too-24.png",Ала-Тоо 24
+#EXTGRP:Кыргызстан
+http://ott.server-iptv.live/5701/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Oʻzbekiston"  tvg-id="biz" tvg-logo="http://cdn.server-iptv.live/logo/tv/biz.png",Biz
+#EXTGRP:Oʻzbekiston
+http://ott.server-iptv.live/5206/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Oʻzbekiston"  tvg-id="biz-cinema" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv-biz-cinema.jpg",Biz Cinema
+#EXTGRP:Oʻzbekiston
+http://ott.server-iptv.live/5203/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Oʻzbekiston"  tvg-id="biz-music" tvg-logo="http://cdn.server-iptv.live/logo/tv/biz_music.png",Biz Music
+#EXTGRP:Oʻzbekiston
+http://ott.server-iptv.live/5202/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Oʻzbekiston"  tvg-id="biz-music" tvg-logo="http://cdn.server-iptv.live/logo/tv/sport-uz.png",Sport UZ
+#EXTGRP:Oʻzbekiston
+http://ott.server-iptv.live/5205/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Oʻzbekiston"  tvg-id="my5-uz" tvg-logo="http://cdn.server-iptv.live/logo/tv/my5-uz.png",My 5
+#EXTGRP:Oʻzbekiston
+http://ott.server-iptv.live/5201/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Armenia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Армения ТВ
+#EXTGRP:Armenia
+http://ott.server-iptv.live/5301/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Armenia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Armenian Public TV
+#EXTGRP:Armenia
+http://ott.server-iptv.live/5302/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Armenia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Shant TV
+#EXTGRP:Armenia
+http://ott.server-iptv.live/5307/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Armenia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Кентрон
+#EXTGRP:Armenia
+http://ott.server-iptv.live/5306/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Armenia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Shoghakat TV
+#EXTGRP:Armenia
+http://ott.server-iptv.live/5308/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Armenia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Новости Հ1
+#EXTGRP:Armenia
+http://ott.server-iptv.live/5305/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Armenia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",ATV (Армения)
+#EXTGRP:Armenia
+http://ott.server-iptv.live/5303/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Armenia"  tvg-id="" tvg-logo="http://cdn.server-iptv.live/logo/tv/dummy_tv.jpg",Fast Sports
+#EXTGRP:Armenia
+http://ott.server-iptv.live/5304/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="trt-turk" tvg-logo="http://cdn.server-iptv.live/logo/tv/trt-turk.png",TRT TURK HD
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5511/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="fox-hd-tr" tvg-logo="http://cdn.server-iptv.live/logo/tv/fox-hd-tr.png",FOX HD
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5501/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="atv-hd-tr" tvg-logo="http://cdn.server-iptv.live/logo/tv/atv-hd-tr.png",ATV HD
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5502/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="kanal-d-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/kanal-d-hd.png",Kanal D
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5504/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="kanal-7-hd-tr" tvg-logo="http://cdn.server-iptv.live/logo/tv/kanal-7-hd-tr.png",Kanal 7
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5505/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="trt-cocuk" tvg-logo="http://cdn.server-iptv.live/logo/tv/trt-cocuk.png",TRT cocuk
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5506/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="trt-1-hd" tvg-logo="http://cdn.server-iptv.live/logo/tv/trt-1-hd.png",TRT 1 HD TR
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5508/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="star-tv-hd-tr" tvg-logo="http://cdn.server-iptv.live/logo/tv/star-tv-hd-tr.png",STAR TV
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5510/video.m3u8?token=S76379DB41
+#EXTINF:0 group-title="Turkey"  tvg-id="show-hd-tr" tvg-logo="http://cdn.server-iptv.live/logo/tv/show-hd-tr.png",SHOW TV
+#EXTGRP:Turkey
+http://ott.server-iptv.live/5503/video.m3u8?token=S76379DB41
+#EXT-X-ENDLIST

@@ -37,8 +37,8 @@
 <div class="player-wrap">
   <video id="video" controls playsinline autoplay></video>
   <div class="osd">
-    <div class="badge" id="now-playing">Загрузка плейлистов...</div>
-    <div class="badge status warn" id="stream-status">Подгрузка</div>
+    <div class="badge" id="now-playing">Поиск .m3u файлов в папке...</div>
+    <div class="badge status warn" id="stream-status">Загрузка</div>
   </div>
 </div>
 
@@ -52,12 +52,16 @@
 
 <div class="list" id="channel-list"></div>
 
-<script id="fallback-m3u" type="text/plain"></script>
-
 <script>
-const SOURCES = [
-  'https://drive.google.com/uc?export=download&id=1Vvhsha0dALMhqE6L-ompgLqPD0MsxIgr',
-  'https://drive.google.com/uc?export=download&id=1Hz5cox8lZg04r-hUsijNVo9N03Nfal89'
+const FALLBACK_M3U_NAMES = [
+  '13.12.2026@community_content (10).m3u',
+  '13.12.2026@community_content (12).m3u',
+  'playlist.m3u',
+  'channels.m3u',
+  'tv.m3u',
+  '1.m3u',
+  '2.m3u',
+  '3.m3u'
 ];
 
 const video = document.getElementById('video');
@@ -74,6 +78,10 @@ let channels = [];
 let currentChannel = null;
 let currentMirrorIdx = 0;
 let stallTimer = null;
+
+function isDotM3U(name) {
+  return /\.m3u$/i.test((name || '').trim());
+}
 
 function normalizeSearch(str) {
   return str.toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ').trim();
@@ -128,19 +136,81 @@ function parseAndFilterM3U(rawText) {
   return Array.from(grouped.values()).sort((a, b) => a.name.localeCompare(b.name, 'ru', { sensitivity: 'base' }));
 }
 
-async function loadSources() {
-  let combined = '';
-  for (const src of SOURCES) {
+async function discoverLocalM3UFiles() {
+  const found = new Set();
+
+  // 1. Листинг текущей папки (локальные серверы, Apache, Nginx с autoindex и т.д.)
+  try {
+    const dirRes = await fetch('./', { cache: 'no-store' });
+    if (dirRes.ok) {
+      const html = await dirRes.text();
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      doc.querySelectorAll('a[href]').forEach(a => {
+        const rawHref = a.getAttribute('href') || '';
+        let decoded = rawHref;
+        try { decoded = decodeURIComponent(rawHref); } catch (_) {}
+        const cleanPath = decoded.split('#')[0].split('?')[0];
+        if (!cleanPath.includes('://') && isDotM3U(cleanPath)) {
+          const fileName = cleanPath.split('/').pop();
+          if (fileName && isDotM3U(fileName)) {
+            found.add(fileName);
+          }
+        }
+      });
+    }
+  } catch (_) {}
+
+  // 2. GitHub Pages (*.github.io) — получаем список файлов через GitHub Contents API
+  if (found.size === 0 && location.hostname.endsWith('.github.io')) {
     try {
-      const res = await fetch(src, { cache: 'no-store' });
-      if (res.ok) {
-        combined += '\n' + await res.text();
+      const owner = location.hostname.split('.')[0];
+      const parts = location.pathname.split('/').filter(Boolean);
+      const repo = parts[0] || `${owner}.github.io`;
+      const dirParts = parts.slice(1);
+      if (dirParts.length && dirParts[dirParts.length - 1].includes('.')) dirParts.pop();
+      const apiPath = dirParts.join('/');
+      const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${encodeURI(apiPath)}`;
+      const ghRes = await fetch(apiUrl, { cache: 'no-store' });
+      if (ghRes.ok) {
+        const items = await ghRes.json();
+        if (Array.isArray(items)) {
+          items.forEach(item => {
+            if (item.type === 'file' && isDotM3U(item.name)) {
+              found.add(item.name);
+            }
+          });
+        }
       }
     } catch (_) {}
   }
 
-  if (!combined.trim()) {
-    combined = document.getElementById('fallback-m3u').textContent || '';
+  // 3. Запасной список известных .m3u имён, если сервер не отдаёт листинг директории
+  if (found.size === 0) {
+    FALLBACK_M3U_NAMES.filter(isDotM3U).forEach(name => found.add(name));
+  }
+
+  return Array.from(found).filter(isDotM3U);
+}
+
+async function loadSources() {
+  const files = await discoverLocalM3UFiles();
+  let combined = '';
+  let loadedCount = 0;
+
+  for (const file of files) {
+    if (!isDotM3U(file)) continue;
+    try {
+      // Кодируем + и # и пробелы корректно для любых имён файлов
+      const safeRelUrl = './' + file.split('/').map(seg => encodeURIComponent(seg)).join('/');
+      const res = await fetch(safeRelUrl, { cache: 'no-store' });
+      if (res.ok) {
+        const text = await res.text();
+        if (text.includes('#EXTINF') || text.includes('http')) {
+          combined += '\n' + text;
+          loadedCount++;
+        }
+      }
+    } catch (_) {}
   }
 
   channels = parseAndFilterM3U(combined);
@@ -149,8 +219,8 @@ async function loadSources() {
   if (channels.length > 0) {
     selectChannel(channels[0]);
   } else {
-    nowPlayingEl.textContent = 'Каналы не загружены';
-    setStatus('Проверьте доступ к файлам', 'err');
+    nowPlayingEl.textContent = loadedCount === 0 ? '.m3u файлы не найдены' : 'Список пуст';
+    setStatus(loadedCount === 0 ? 'Положите .m3u в папку' : '0 каналов', 'err');
   }
 }
 

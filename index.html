@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>ТелеВизор</title>
+<title>ТВ Плеер • OTT (.m3u / .m3u8)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -243,6 +243,17 @@
 
     <!-- Список каналов -->
     <div id="channel-list" class="flex-1 overflow-y-auto p-2.5 sm:p-3 space-y-1.5"></div>
+
+    <!-- Пагинация списка каналов (по 100 каналов на страницу) -->
+    <div id="pagination-bar" class="hidden glass border-x-0 border-b-0 border-t border-white/10 px-3 py-2 shrink-0 flex items-center justify-between gap-2 text-xs">
+      <button type="button" id="prev-page-btn" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 disabled:opacity-35 disabled:pointer-events-none border border-white/10 text-slate-200 font-medium transition">
+        Назад
+      </button>
+      <div id="page-numbers" class="flex items-center gap-1 overflow-x-auto max-w-[60%] py-0.5"></div>
+      <button type="button" id="next-page-btn" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 disabled:opacity-35 disabled:pointer-events-none border border-white/10 text-slate-200 font-medium transition">
+        Вперёд
+      </button>
+    </div>
   </aside>
 
 <script>
@@ -277,12 +288,12 @@ const liveIndicatorEl = document.getElementById('live-indicator');
 const searchInput = document.getElementById('search');
 const clearBtn = document.getElementById('clear-search');
 const countEl = document.getElementById('result-count');
+const paginationBar = document.getElementById('pagination-bar');
+const prevPageBtn = document.getElementById('prev-page-btn');
+const nextPageBtn = document.getElementById('next-page-btn');
+const pageNumbersEl = document.getElementById('page-numbers');
 
-const prevChannelBtn = document.getElementById('prev-channel-btn');
-const nextChannelBtn = document.getElementById('next-channel-btn');
-const switchMirrorBtn = document.getElementById('switch-mirror-btn');
-const mirrorBtnLabel = document.getElementById('mirror-btn-label');
-const fullscreenBtn = document.getElementById('fullscreen-btn');
+const CHANNELS_PER_PAGE = 100;
 
 // Элементы диагностики файлов
 const diagPanel = document.getElementById('diag-panel');
@@ -313,6 +324,7 @@ let hls = null;
 let mpegtsPlayer = null;
 let channels = [];
 let filteredChannels = [];
+let currentPage = 1;
 let currentChannel = null;
 let currentMirrorIdx = 0;
 let stallTimer = null;
@@ -1108,6 +1120,10 @@ video.addEventListener('error', () => {
 function selectChannel(ch) {
   currentChannel = ch;
   currentMirrorIdx = 0;
+  const idxInFiltered = filteredChannels.findIndex(c => c.name === ch.name);
+  if (idxInFiltered !== -1) {
+    currentPage = Math.floor(idxInFiltered / CHANNELS_PER_PAGE) + 1;
+  }
   renderList(searchInput.value);
   playCurrentMirror();
 }
@@ -1135,8 +1151,93 @@ nextChannelBtn.addEventListener('click', () => {
 });
 
 /* ============================================================================
- * ОТРИСОВКА СПИСКА КАНАЛОВ И ПОИСК
+ * ОТРИСОВКА СПИСКА КАНАЛОВ, ПАГИНАЦИЯ (100/СТР.) И ПОИСК
  * ============================================================================ */
+
+/**
+ * Формирует компактный список номеров страниц с многоточиями вокруг текущей страницы
+ */
+function buildPageItems(totalPages, current) {
+  if (totalPages <= 7) {
+    return Array.from({ length: totalPages }, (_, i) => i + 1);
+  }
+  const pages = new Set([1, totalPages, current - 1, current, current + 1]);
+  const sorted = Array.from(pages).filter(p => p >= 1 && p <= totalPages).sort((a, b) => a - b);
+  const result = [];
+  for (let i = 0; i < sorted.length; i++) {
+    if (i > 0 && sorted[i] - sorted[i - 1] > 1) {
+      result.push('...');
+    }
+    result.push(sorted[i]);
+  }
+  return result;
+}
+
+/**
+ * Отрисовка кнопок «Назад», номеров страниц и «Вперёд»
+ */
+function renderPagination(totalItems) {
+  const totalPages = Math.max(1, Math.ceil(totalItems / CHANNELS_PER_PAGE));
+  if (currentPage > totalPages) currentPage = totalPages;
+  if (currentPage < 1) currentPage = 1;
+
+  if (totalItems <= CHANNELS_PER_PAGE) {
+    paginationBar.classList.add('hidden');
+    paginationBar.classList.remove('flex');
+    return;
+  }
+
+  paginationBar.classList.remove('hidden');
+  paginationBar.classList.add('flex');
+
+  prevPageBtn.disabled = currentPage <= 1;
+  nextPageBtn.disabled = currentPage >= totalPages;
+
+  pageNumbersEl.innerHTML = '';
+  const items = buildPageItems(totalPages, currentPage);
+
+  items.forEach(item => {
+    if (item === '...') {
+      const dots = document.createElement('span');
+      dots.className = 'px-1.5 text-slate-500 select-none';
+      dots.textContent = '...';
+      pageNumbersEl.appendChild(dots);
+      return;
+    }
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    const isCurrent = item === currentPage;
+    btn.className = isCurrent
+      ? 'min-w-[28px] h-7 px-2 rounded-lg bg-indigo-500 text-white font-semibold shadow-sm shadow-indigo-950 transition'
+      : 'min-w-[28px] h-7 px-2 rounded-lg bg-white/[0.04] hover:bg-white/10 text-slate-300 transition';
+    btn.textContent = String(item);
+    btn.onclick = () => {
+      if (currentPage === item) return;
+      currentPage = item;
+      renderList(searchInput.value);
+      listEl.scrollTop = 0;
+    };
+    pageNumbersEl.appendChild(btn);
+  });
+}
+
+prevPageBtn.addEventListener('click', () => {
+  if (currentPage > 1) {
+    currentPage--;
+    renderList(searchInput.value);
+    listEl.scrollTop = 0;
+  }
+});
+
+nextPageBtn.addEventListener('click', () => {
+  const totalPages = Math.max(1, Math.ceil(filteredChannels.length / CHANNELS_PER_PAGE));
+  if (currentPage < totalPages) {
+    currentPage++;
+    renderList(searchInput.value);
+    listEl.scrollTop = 0;
+  }
+});
 
 function renderList(filter = '') {
   const q = normalizeSearch(filter);
@@ -1153,6 +1254,7 @@ function renderList(filter = '') {
   countEl.textContent = String(filteredChannels.length);
 
   if (filteredChannels.length === 0) {
+    renderPagination(0);
     const empty = document.createElement('div');
     empty.className = 'text-center text-slate-400 py-10 px-4 text-sm';
     empty.textContent = 'Ничего не найдено';
@@ -1160,9 +1262,19 @@ function renderList(filter = '') {
     return;
   }
 
+  const totalPages = Math.max(1, Math.ceil(filteredChannels.length / CHANNELS_PER_PAGE));
+  if (currentPage > totalPages) currentPage = totalPages;
+  if (currentPage < 1) currentPage = 1;
+
+  renderPagination(filteredChannels.length);
+
+  const startIdx = (currentPage - 1) * CHANNELS_PER_PAGE;
+  const pageItems = filteredChannels.slice(startIdx, startIdx + CHANNELS_PER_PAGE);
+
   const fragment = document.createDocumentFragment();
 
-  filteredChannels.forEach((ch, index) => {
+  pageItems.forEach((ch, offsetIdx) => {
+    const globalIndex = startIdx + offsetIdx;
     const isActive = currentChannel && currentChannel.name === ch.name;
     const { initials, gradient } = getChannelAvatarMeta(ch.name);
     const hasM3u8 = ch.urls.some(u => u.toLowerCase().includes('.m3u8'));
@@ -1182,7 +1294,7 @@ function renderList(filter = '') {
             ${escapeHtml(ch.name)}
           </div>
           <div class="text-[11px] ${isActive ? 'text-indigo-300' : 'text-slate-500'} flex items-center gap-1.5 mt-0.5 truncate">
-            <span>#${index + 1}</span>
+            <span>#${globalIndex + 1}</span>
             ${hasM3u8 ? '<span>• M3U8</span>' : ''}
             ${isActive ? '<span>• В эфире</span>' : ''}
           </div>
@@ -1202,10 +1314,16 @@ function renderList(filter = '') {
   listEl.appendChild(fragment);
 }
 
-searchInput.addEventListener('input', (e) => renderList(e.target.value));
+searchInput.addEventListener('input', (e) => {
+  currentPage = 1;
+  renderList(e.target.value);
+  listEl.scrollTop = 0;
+});
 clearBtn.addEventListener('click', () => {
   searchInput.value = '';
+  currentPage = 1;
   renderList('');
+  listEl.scrollTop = 0;
   searchInput.focus();
 });
 

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>ТВ Плеер</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/mpegts.js@latest/dist/mpegts.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0f0f13; color: #fff; font-family: system-ui, -apple-system, sans-serif; display: flex; flex-direction: column; height: 100dvh; overflow: hidden; }
+  .player-wrap { position: relative; width: 100%; background: #000; aspect-ratio: 16/9; max-height: 45dvh; flex-shrink: 0; }
+  video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+  .osd { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; justify-content: space-between; align-items: flex-start; pointer-events: none; z-index: 10; gap: 8px; }
+  .badge { background: rgba(0,0,0,0.72); padding: 5px 10px; border-radius: 6px; font-size: 13px; font-weight: 600; backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.15); }
+  .status { font-size: 12px; color: #4ade80; white-space: nowrap; }
+  .status.warn { color: #facc15; }
+  .status.err { color: #f87171; }
+  .search-box { padding: 10px; background: #18181f; border-bottom: 1px solid #272732; flex-shrink: 0; display: flex; align-items: center; gap: 8px; }
+  .search-wrap { position: relative; flex: 1; display: flex; align-items: center; }
+  .search-wrap input { width: 100%; padding: 10px 36px 10px 12px; border-radius: 8px; border: 1px solid #323240; background: #0f0f13; color: #fff; font-size: 15px; outline: none; }
+  .search-wrap input:focus { border-color: #6366f1; }
+  .clear-btn { position: absolute; right: 8px; background: none; border: none; color: #9ca3af; font-size: 18px; line-height: 1; padding: 4px 6px; cursor: pointer; display: none; }
+  .clear-btn.visible { display: block; }
+  .count-badge { font-size: 12px; color: #a5b4fc; background: #252533; padding: 6px 9px; border-radius: 7px; white-space: nowrap; }
+  .list { flex: 1; overflow-y: auto; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+  .item { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; background: #18181f; border-radius: 10px; cursor: pointer; border: 1px solid transparent; transition: 0.15s; }
+  .item:active { transform: scale(0.99); }
+  .item.active { background: #252533; border-color: #6366f1; }
+  .item-name { font-size: 15px; font-weight: 500; }
+  .item-mirrors { font-size: 11px; background: #2e2e3d; color: #a5b4fc; padding: 3px 7px; border-radius: 5px; }
+  .empty { text-align: center; color: #9ca3af; padding: 24px 12px; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<div class="player-wrap">
+  <video id="video" controls playsinline autoplay></video>
+  <div class="osd">
+    <div class="badge" id="now-playing">Загрузка плейлистов...</div>
+    <div class="badge status warn" id="stream-status">Подгрузка</div>
+  </div>
+</div>
+
+<div class="search-box">
+  <div class="search-wrap">
+    <input type="text" id="search" placeholder="Поиск канала..." autocomplete="off">
+    <button type="button" class="clear-btn" id="clear-search" aria-label="Очистить поиск">×</button>
+  </div>
+  <div class="count-badge" id="result-count">0</div>
+</div>
+
+<div class="list" id="channel-list"></div>
+
+<script id="fallback-m3u" type="text/plain"></script>
+
+<script>
+const SOURCES = [
+  'https://drive.google.com/uc?export=download&id=1Vvhsha0dALMhqE6L-ompgLqPD0MsxIgr',
+  'https://drive.google.com/uc?export=download&id=1Hz5cox8lZg04r-hUsijNVo9N03Nfal89'
+];
+
+const video = document.getElementById('video');
+const listEl = document.getElementById('channel-list');
+const nowPlayingEl = document.getElementById('now-playing');
+const statusEl = document.getElementById('stream-status');
+const searchInput = document.getElementById('search');
+const clearBtn = document.getElementById('clear-search');
+const countEl = document.getElementById('result-count');
+
+let hls = null;
+let mpegtsPlayer = null;
+let channels = [];
+let currentChannel = null;
+let currentMirrorIdx = 0;
+let stallTimer = null;
+
+function normalizeSearch(str) {
+  return str.toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ').trim();
+}
+
+function setStatus(text, type = '') {
+  statusEl.textContent = text;
+  statusEl.className = 'badge status ' + type;
+}
+
+function endsWithUA(name) {
+  return /(?:[\s_\-\(\[\|]+|^)ua[\)\]]*$/i.test(name.trim());
+}
+
+function parseAndFilterM3U(rawText) {
+  const lines = rawText.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  const rawEntries = [];
+  let pendingName = null;
+
+  for (const line of lines) {
+    if (line.startsWith('#EXTINF:')) {
+      const commaIdx = line.lastIndexOf(',');
+      pendingName = commaIdx !== -1 ? line.slice(commaIdx + 1).trim() : 'Без названия';
+    } else if (!line.startsWith('#') && pendingName) {
+      rawEntries.push({ name: pendingName, url: line });
+      pendingName = null;
+    }
+  }
+
+  // Убираем первые 2 канала
+  const sliced = rawEntries.slice(2);
+  const grouped = new Map();
+
+  for (const entry of sliced) {
+    const cleanName = entry.name.replace(/\s+/g, ' ').trim();
+    if (!cleanName) continue;
+
+    // Отсеиваем каналы с UA на конце
+    if (endsWithUA(cleanName)) continue;
+
+    const key = cleanName.toLowerCase();
+    if (!grouped.has(key)) {
+      grouped.set(key, { name: cleanName, urls: [] });
+    }
+    const ch = grouped.get(key);
+    if (!ch.urls.includes(entry.url)) {
+      ch.urls.push(entry.url);
+    }
+  }
+
+  // Сортировка от А до Я
+  return Array.from(grouped.values()).sort((a, b) => a.name.localeCompare(b.name, 'ru', { sensitivity: 'base' }));
+}
+
+async function loadSources() {
+  let combined = '';
+  for (const src of SOURCES) {
+    try {
+      const res = await fetch(src, { cache: 'no-store' });
+      if (res.ok) {
+        combined += '\n' + await res.text();
+      }
+    } catch (_) {}
+  }
+
+  if (!combined.trim()) {
+    combined = document.getElementById('fallback-m3u').textContent || '';
+  }
+
+  channels = parseAndFilterM3U(combined);
+  renderList(searchInput.value);
+
+  if (channels.length > 0) {
+    selectChannel(channels[0]);
+  } else {
+    nowPlayingEl.textContent = 'Каналы не загружены';
+    setStatus('Проверьте доступ к файлам', 'err');
+  }
+}
+
+function destroyPlayers() {
+  clearTimeout(stallTimer);
+  if (hls) { hls.destroy(); hls = null; }
+  if (mpegtsPlayer) { mpegtsPlayer.destroy(); mpegtsPlayer = null; }
+  video.removeAttribute('src');
+  video.load();
+}
+
+function switchToNextMirror(reason) {
+  if (!currentChannel) return;
+  if (currentMirrorIdx + 1 < currentChannel.urls.length) {
+    currentMirrorIdx++;
+    setStatus(`Сбой (${reason}), поток ${currentMirrorIdx + 1}/${currentChannel.urls.length}...`, 'warn');
+    playCurrentMirror();
+  } else {
+    setStatus('Все потоки недоступны', 'err');
+  }
+}
+
+function resetStallWatchdog() {
+  clearTimeout(stallTimer);
+  stallTimer = setTimeout(() => {
+    switchToNextMirror('таймаут');
+  }, 8000);
+}
+
+function playCurrentMirror() {
+  destroyPlayers();
+  const url = currentChannel.urls[currentMirrorIdx];
+  const mirrorLabel = currentChannel.urls.length > 1 ? ` [${currentMirrorIdx + 1}/${currentChannel.urls.length}]` : '';
+  nowPlayingEl.textContent = currentChannel.name + mirrorLabel;
+  setStatus('Подключение...', 'warn');
+  resetStallWatchdog();
+
+  const isTs = url.toLowerCase().includes('.ts') && !url.toLowerCase().includes('.m3u8');
+
+  if (isTs && window.mpegts && mpegts.getFeatureList().mseLivePlayback) {
+    mpegtsPlayer = mpegts.createPlayer({ type: 'mse', isLive: true, url: url });
+    mpegtsPlayer.attachMediaElement(video);
+    mpegtsPlayer.load();
+    mpegtsPlayer.play().catch(() => {});
+    mpegtsPlayer.on(mpegts.Events.ERROR, () => switchToNextMirror('ошибка TS'));
+  } else if (Hls.isSupported()) {
+    hls = new Hls({ manifestLoadingTimeOut: 6000, levelLoadingTimeOut: 6000, fragLoadingTimeOut: 6000 });
+    hls.loadSource(url);
+    hls.attachMedia(video);
+    hls.on(Hls.Events.MANIFEST_PARSED, () => video.play().catch(() => {}));
+    hls.on(Hls.Events.ERROR, (_, data) => {
+      if (data.fatal) switchToNextMirror('ошибка HLS');
+    });
+  } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+    video.src = url;
+    video.play().catch(() => {});
+  } else {
+    switchToNextMirror('не поддерживается');
+  }
+}
+
+video.addEventListener('playing', () => {
+  clearTimeout(stallTimer);
+  setStatus('В эфире');
+});
+
+video.addEventListener('waiting', () => {
+  setStatus('Буферизация...', 'warn');
+  resetStallWatchdog();
+});
+
+video.addEventListener('error', () => {
+  switchToNextMirror('ошибка видео');
+});
+
+function selectChannel(ch) {
+  currentChannel = ch;
+  currentMirrorIdx = 0;
+  renderList(searchInput.value);
+  playCurrentMirror();
+}
+
+function renderList(filter = '') {
+  const q = normalizeSearch(filter);
+  clearBtn.classList.toggle('visible', filter.length > 0);
+  listEl.innerHTML = '';
+
+  const filtered = channels.filter(ch => normalizeSearch(ch.name).includes(q));
+  countEl.textContent = String(filtered.length);
+
+  if (filtered.length === 0) {
+    const empty = document.createElement('div');
+    empty.className = 'empty';
+    empty.textContent = 'Ничего не найдено';
+    listEl.appendChild(empty);
+    return;
+  }
+
+  filtered.forEach(ch => {
+    const div = document.createElement('div');
+    div.className = 'item' + (currentChannel && currentChannel.name === ch.name ? ' active' : '');
+    div.innerHTML = `
+      <span class="item-name">${ch.name}</span>
+      ${ch.urls.length > 1 ? `<span class="item-mirrors">${ch.urls.length} ист.</span>` : ''}
+    `;
+    div.onclick = () => selectChannel(ch);
+    listEl.appendChild(div);
+  });
+}
+
+searchInput.addEventListener('input', (e) => renderList(e.target.value));
+clearBtn.addEventListener('click', () => {
+  searchInput.value = '';
+  renderList('');
+  searchInput.focus();
+});
+
+loadSources();
+</script>
+</body>
+</html>
